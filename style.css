@@ -1,0 +1,380 @@
+
+/* NEXORA - MAIN WEBSITE STYLING */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #050b20;
+    color: white;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    text-align: center;
+}
+
+/* HEADER AND NAVIGATION */
+
+header {
+    background: #111d35;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    color: #a78bfa;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 5px;
+    font-size: 13px;
+}
+
+/* HERO SECTION */
+
+.hero-content {
+    text-align: center;
+    padding: 90px 20px;
+    background:
+        radial-gradient(circle at 50% 40%,
+        rgba(0,191,255,0.18), transparent 65%),
+        linear-gradient(135deg, #050b20, #10143a);
+    border-radius: 15px;
+    margin: 20px 0;
+}
+
+.hero-tag {
+    color: #00d9ff;
+    letter-spacing: 4px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.hero-content h1 {
+    font-size: 34px;
+    color: white;
+    margin: 20px 0;
+}
+
+.hero-content h1 span {
+    color: #00d9ff;
+    text-shadow: 0 0 15px #00bfff;
+}
+
+.hero-content h2 {
+    color: #b58cff;
+    font-size: 18px;
+}
+
+.hero-content p {
+    color: #d0d7ee;
+    line-height: 1.8;
+    max-width: 550px;
+    margin: 20px auto;
+}
+
+.hero-btn {
+    display: inline-block;
+    padding: 13px 28px;
+    background: linear-gradient(90deg, #00bfff, #8050ff);
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+    margin-top: 15px;
+    box-shadow: 0 0 15px rgba(0,191,255,0.4);
+}
+
+/* ABOUT SECTION */
+
+#about {
+    padding: 50px 20px;
+    text-align: center;
+    background: #0c1430;
+    border-radius: 15px;
+    margin: 25px 0;
+}
+
+#about h2 {
+    color: #00d9ff;
+    margin-bottom: 20px;
+}
+
+#about h3 {
+    color: #b58cff;
+    margin-bottom: 20px;
+}
+
+#about p {
+    margin: 10px 0;
+    color: #d0d7ee;
+    font-size: 16px;
+}
+
+/* PROFILE PICTURE */
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+.profile-img {
+    width: 180px;
+    max-width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #00d9ff;
+    display: block;
+    margin: 20px auto;
+    box-shadow: 0 0 15px #00bfff;
+}
+
+/* SERVICES SECTION */
+
+#services {
+    padding: 50px 20px;
+    text-align: center;
+    background: #080f27;
+    border-radius: 15px;
+    margin: 25px 0;
+}
+
+#services h2 {
+    color: #00d9ff;
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.services-intro {
+    color: #d0d7ee;
+    margin-bottom: 30px;
+}
+
+.services-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.service-card {
+    background: #111d35;
+    border: 1px solid #00bfff;
+    border-radius: 15px;
+    padding: 25px 20px;
+    width: 280px;
+    box-shadow: 0 0 12px rgba(0,191,255,0.15);
+    transition: 0.3s;
+}
+
+.service-card h3 {
+    color: #a78bfa;
+    margin-bottom: 15px;
+    font-size: 19px;
+}
+
+.service-card p {
+    color: #d0d7ee;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 20px #00bfff;
+}
+
+/* CONTACT SECTION */
+
+#contact {
+    padding: 50px 20px;
+    background: #0c1430;
+    border-radius: 15px;
+    margin: 25px 0;
+}
+
+#contact h2 {
+    color: #00d9ff;
+    margin-bottom: 15px;
+}
+
+.contact-intro,
+.contact-info {
+    color: #d0d7ee;
+    margin: 15px 0;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+.menu-toggle {
+    display: none;
+    background: transparent;
+    color: #00d9ff;
+    border: 2px solid #00d9ff;
+    border-radius: 6px;
+    padding: 6px 12px;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+@media (max-width: 600px) {
+
+    header {
+        position: relative;
+        justify-content: space-between;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    nav {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px 0;
+    }
+
+    nav.active {
+        display: flex;
+    }
+
+    nav a {
+        display: block;
+        padding: 8px;
+        font-size: 14px;
+    }
+
+    .hero-content {
+        padding: 65px 15px;
+    }
+
+    .hero-content h1 {
+        font-size: 27px;
+    }
+
+    .hero-content h2 {
+        font-size: 16px;
+    }
+
+    #about {
+        padding: 35px 15px;
+    }
+
+    .service-card {
+        width: 100%;
+        max-width: 350px;
+    }
+}
+#contact {
+    padding: 60px 20px;
+    text-align: center;
+    background: #101c36;
+    color: white;
+}
+
+#contact h2 {
+    font-size: 30px;
+    margin-bottom: 20px;
+    color: #00c2ff;
+}
+
+#contact p {
+    color: #ffffff;
+}
+
+.contact-info {
+    margin: 20px 0;
+}
+
+form {
+    max-width: 500px;
+    margin: 20px auto;
+}
+
+form input,
+form textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    background: #ffffff;
+    color: #222222;
+    border: 1px solid #00c2ff;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+form input::placeholder,
+form textarea::placeholder {
+    color: #555555;
+}
+
+form textarea {
+    height: 120px;
+}
+
+form button {
+    padding: 12px 25px;
+    background: #00c2ff;
+    color: #101c36;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+footer {
+    background: #080f20;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+footer h3 {
+    color: #00c2ff;
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+footer p {
+    color: #ffffff;
+    font-size: 14px;
+    margin: 8px 0;
+}
+html {
+    scroll-behavior: smooth;
+}
+.service-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0, 194, 255, 0.2);
+}
+button {
+    transition: 0.3s ease;
+}
+
+button:hover {
+    background: #008bb8;
+    transform: scale(1.05);
+}
+
+
+    
